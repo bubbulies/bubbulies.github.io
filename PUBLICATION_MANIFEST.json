@@ -74,9 +74,19 @@
       "bytes": 1083
     },
     {
+      "path": "PublicSite/assets/licenses/capgo-native-purchases-LICENSE.txt",
+      "sha256": "86cf9656479f1edb82245b985f4a2cc0d503b945766ebeda4269c60b307699ae",
+      "bytes": 16725
+    },
+    {
       "path": "PublicSite/assets/licenses/firebase-Apache-2.0-LICENSE.txt",
       "sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
       "bytes": 11357
+    },
+    {
+      "path": "PublicSite/assets/licenses/google-signin-ios-LICENSE.txt",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "bytes": 11358
     },
     {
       "path": "PublicSite/assets/licenses/phaser-LICENSE.txt",
@@ -120,13 +130,13 @@
     },
     {
       "path": "PublicSite/content/ar.json",
-      "sha256": "b7f8bef229c0b93e9a36ca42e365d388e5a9a358a0087811153efc8452203c5d",
-      "bytes": 61156
+      "sha256": "01fc6dbb1741ad650df8f62de160773cbece64ceb2ea017f3e1aa4e8d861a627",
+      "bytes": 62416
     },
     {
       "path": "PublicSite/content/en.json",
-      "sha256": "5bad87d0fd81d920e1c35bcc1085c70368f0425fa3ec6c6b9dfcf33efda2ef23",
-      "bytes": 43570
+      "sha256": "dfe3b77b8f6cf5602a2549c68db507e7286f0566e43242e62e6416515bf28a52",
+      "bytes": 44393
     },
     {
       "path": "PublicSite/publisher.json",
@@ -140,8 +150,8 @@
     },
     {
       "path": "PublicSite/tests/test_site.py",
-      "sha256": "9d7f99a42761df1582f94eb1f50d799db1064da35bd4fcd891d936035d1be16b",
-      "bytes": 13294
+      "sha256": "42d40215e397214f151010a73647cc61a509478c6402423d0d508c6c42a395c4",
+      "bytes": 13783
     },
     {
       "path": "README.md",
@@ -155,8 +165,8 @@
     },
     {
       "path": "Tools/prepare_assets.py",
-      "sha256": "d35ae8a0e4d795a9e94882188e89158c705e3ade28eb123e224040c2befd8965",
-      "bytes": 8514
+      "sha256": "889ef2104cb0f62aeb064179089da0700f1eb9a7f78b4c41ec3f1cd5b66ffaae",
+      "bytes": 8809
     },
     {
       "path": "Tools/test_public_site.py",
@@ -195,13 +205,13 @@
     },
     {
       "path": "docs/ar/account-deletion/index.html",
-      "sha256": "9eb38500e97187a27509e0d5c23ffe1d1a27d1a0bb91eb39b478ead02b023be8",
-      "bytes": 8883
+      "sha256": "b0e5bc50e112d0d421a1c8c77c085c7bf026dc09858847c8f7ef93b1f99cf139",
+      "bytes": 8998
     },
     {
       "path": "docs/ar/credits/index.html",
-      "sha256": "7122c43bdab42a3a0245a20039ac9bee9ce629a687259b63f92627915c536188",
-      "bytes": 7432
+      "sha256": "20452df4728209c0231d84164bab64db7d593277dc1daec55b6b86427cc7c4a7",
+      "bytes": 7908
     },
     {
       "path": "docs/ar/index.html",
@@ -210,8 +220,8 @@
     },
     {
       "path": "docs/ar/privacy/index.html",
-      "sha256": "74823eb3c85926cc1b8d937211105cc3fb615be0fb27d0bdb07c46a46382d17a",
-      "bytes": 33966
+      "sha256": "e24e31bef4774a903209803f431723db6f9a28d1848b46038175baa4c5856e0d",
+      "bytes": 34713
     },
     {
       "path": "docs/ar/support/index.html",
@@ -220,8 +230,8 @@
     },
     {
       "path": "docs/ar/terms/index.html",
-      "sha256": "830994debbaf7e67eef213b7427ebcba61e81c212751198dad14988fc523de3e",
-      "bytes": 16467
+      "sha256": "3b8d09cf66efea105e0c0b46037410484b64e7db0d458fb0634d4cce48984869",
+      "bytes": 16609
     },
     {
       "path": "docs/assets/icon-180.webp",
@@ -274,9 +284,19 @@
       "bytes": 1083
     },
     {
+      "path": "docs/assets/licenses/capgo-native-purchases-LICENSE.txt",
+      "sha256": "86cf9656479f1edb82245b985f4a2cc0d503b945766ebeda4269c60b307699ae",
+      "bytes": 16725
+    },
+    {
       "path": "docs/assets/licenses/firebase-Apache-2.0-LICENSE.txt",
       "sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
       "bytes": 11357
+    },
+    {
+      "path": "docs/assets/licenses/google-signin-ios-LICENSE.txt",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "bytes": 11358
     },
     {
       "path": "docs/assets/licenses/phaser-LICENSE.txt",
@@ -330,13 +350,13 @@
     },
     {
       "path": "docs/en/account-deletion/index.html",
-      "sha256": "82c2ccaf6262463665ef77c94d27396079541bc46eb9c582f4655c06d54ec7a5",
-      "bytes": 6810
+      "sha256": "375112ddfd2f3d29ff0f93b0484555b3d05fd8c532c37b39d6c714ec253e5670",
+      "bytes": 6889
     },
     {
       "path": "docs/en/credits/index.html",
-      "sha256": "f556b19ee6ae7ae3d96574e0cd3ba97c3aecbdf0da6a760d94cac37522cdefab",
-      "bytes": 6432
+      "sha256": "b80b819bae3e92a554305a43d7292b5c67157183184ea5ef321cf2faec9adb60",
+      "bytes": 6826
     },
     {
       "path": "docs/en/index.html",
@@ -345,8 +365,8 @@
     },
     {
       "path": "docs/en/privacy/index.html",
-      "sha256": "f27d7269f1d47e82cd1904ea5c6f80f83f375007474c37413ba84182ccd5ddd8",
-      "bytes": 24494
+      "sha256": "f1498c67df2d057edf297df220d4ebe69fdd9a7afbbe005e296130563535555a",
+      "bytes": 24985
     },
     {
       "path": "docs/en/support/index.html",
@@ -355,8 +375,8 @@
     },
     {
       "path": "docs/en/terms/index.html",
-      "sha256": "b87f549872b19c4e3c2349c31b58430d7b6bd5b5b621a8b336111450ef41bdf0",
-      "bytes": 12111
+      "sha256": "9e33d4ecde91ac70bbfd2fb9fb81fdce8b5f89369bb5e7b00faccc5be463a199",
+      "bytes": 12190
     },
     {
       "path": "docs/i/index.html",
@@ -370,8 +390,8 @@
     },
     {
       "path": "docs/legal-documents.json",
-      "sha256": "91c88ebf1ffb2fae59ace4f071b47a41335348cfa4b5963885ec94b39dfb2ca7",
-      "bytes": 102025
+      "sha256": "298534d8cb2429f35d4cb8db71b6432ef43df8dc26a24a454417ea8e793c9276",
+      "bytes": 104108
     },
     {
       "path": "docs/privacy/index.html",

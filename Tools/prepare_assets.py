@@ -50,6 +50,9 @@ LICENSES = (
     ("node_modules/@capacitor/haptics/LICENSE", "capacitor-haptics-LICENSE.txt"),
     ("node_modules/@capacitor/preferences/LICENSE", "capacitor-preferences-LICENSE.txt"),
     ("node_modules/@capacitor-community/admob/LICENSE", "capacitor-community-admob-LICENSE.txt"),
+    ("node_modules/@capgo/native-purchases/LICENSE", "capgo-native-purchases-LICENSE.txt"),
+    # GoogleSignIn-iOS (Apache-2.0) is a Swift package, not an npm module: its LICENSE was copied
+    # once from the SwiftPM checkout to assets/licenses/google-signin-ios-LICENSE.txt and is kept as is.
     # Firebase JavaScript SDK (package license field "Apache-2.0") and the
     # Firebase Apple SDK are both Apache-2.0; the package ships no LICENSE file,
     # so the standard license text is taken from another installed package.

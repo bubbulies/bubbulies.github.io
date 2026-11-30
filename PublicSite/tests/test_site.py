@@ -127,12 +127,19 @@ class BuiltSite(unittest.TestCase):
                      "Crashlytics", "off until you turn them on", "“male” or “female”", "never sent to us",
                      "aged 13 and over", "not directed at children under 13", "Remote Config", "GitHub Pages",
                      "Cloudflare", "Dammam, Saudi Arabia", "one-time notice", "can’t be recovered", "unique",
-                     "200 Coins", "Apple processes the payment", "payment details", "Google sign-in", "delete your account"):
+                     "200 Coins", "Apple processes the payment", "payment details", "Google sign-in", "delete your account",
+                     "two years after the purchase", "Player reports: 180 days", "report a player"):
             self.assertIn(fact, en, fact)
         ar = self.page("ar/privacy/index.html")
         for fact in ("8 أيام", "أفضل 50", "Google AdMob", "إعلانات غير مخصّصة", "13 عاماً", "«ذكر» أو «أنثى»", "App Check", "Crashlytics",
-                     "Cloudflare", "الدمام", "حساب ضيف", "Apple تعالج الدفع", "فريدة"):
+                     "Cloudflare", "الدمام", "حساب ضيف", "Apple تعالج الدفع", "فريدة", "سنتين", "180 يوماً"):
             self.assertIn(fact, ar, fact)
+        for page in ("en/privacy/index.html", "ar/privacy/index.html"):
+            self.assertNotIn("inactive", self.page(page))
+            self.assertNotIn("غير النشطة", self.page(page))
+        credits = self.page("en/credits/index.html")
+        for fact in ("Native Purchases", "GoogleSignIn"):
+            self.assertIn(fact, credits, fact)
 
     def test_deletion_and_terms_facts(self):
         deletion = self.page("en/account-deletion/index.html")

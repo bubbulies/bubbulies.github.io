@@ -176,7 +176,7 @@
           "title": "Nicknames, leaderboards and friends",
           "paragraphs": [
             "Nicknames are unique (2 to 20 letters, numbers or simple punctuation). Your nickname is shown on the public leaderboards, to your friends, and to players you send an invitation to or receive one from. Until you choose one, leaderboards show an automatic alias such as “Player 1a2b”. Leaderboards show the top 50 players on each board, plus your own position. Your friends can see your level progress, stars, best Survival score and trophies. Other players never see your email address, Apple ID or Google account.",
-            "bubbulies has no chat. You can remove or block a player at any time. Please don’t use personal details in your nickname."
+            "bubbulies has no chat. Nicknames with offensive words are refused. You can remove or block a player at any time, and report a player from their friend details or a leaderboard row (offensive name, cheating or something else). A report stores your account ID, the reported player’s account ID and name, the reason and the time, so we can review it; it is kept for 180 days and deleted earlier if either account is deleted. The reported player is not told who reported them. Please don’t use personal details in your nickname."
           ],
           "items": []
         },
@@ -194,7 +194,7 @@
           "title": "In-app purchases",
           "paragraphs": [
             "If you buy something in bubbulies, Apple processes the payment. We receive and store the Apple transaction identifiers, the product, the date, the environment (sandbox or live) and what we added to your account, so we can deliver your purchase, restore “forever” items and handle refunds. A random value derived from your account ID is sent to Apple with each purchase so it is credited to the right account. We do not receive your name, email address, Apple ID or payment details.",
-            "Your purchase receipts are deleted when you delete your account. To prevent the same purchase from being redeemed twice and to process refunds, we keep the Apple transaction record (transaction identifiers, product, dates and the random ID of the account it was granted to) after deletion, for as long as Apple can still refund or revoke it."
+            "Your purchase receipts are deleted when you delete your account. To prevent the same purchase from being redeemed twice and to process refunds, we keep the Apple transaction record (transaction identifiers, product, dates and the random ID of the account it was granted to) for two years after the purchase, also after you delete your account, and then delete it automatically."
           ],
           "items": []
         },
@@ -264,11 +264,11 @@
           "paragraphs": [],
           "items": [
             "Device data: until you reset it, delete the app, or the app replaces it. Cached rankings, friends and challenges are refreshed after one day.",
-            "Account data (profile, nickname, best scores, Coins, receipts, friends, leaderboard entries, claimed rewards, purchase receipts and invite records): until you delete your account. A guest account that is no longer reachable (for example after you deleted the app without linking it) stays until you ask us to delete it; we may delete guest accounts that have been inactive for a long time.",
+            "Account data (profile, nickname, best scores, Coins, receipts, friends, leaderboard entries, claimed rewards, purchase receipts and invite records): until you delete your account. A guest account that is no longer reachable (for example after you deleted the app without linking it) stays until you ask us to delete it.",
             "Level run records and unfinished attempts: deleted automatically 8 days after they are created or last updated.",
             "Bonus Pop attempts and Survival challenges: 30 days after they expire. Survival run evidence: 90 days. Friend invitations: 7 days.",
-            "Cloudflare request counters: at most two days.",
-            "After an account is deleted: a marker made of the random user ID and the deletion time, kept for 7 days so an old sign-in session cannot recreate the account; and Apple transaction records, as described under In-app purchases.",
+            "Cloudflare request counters: at most two days. Player reports: 180 days. Apple transaction records: two years after the purchase.",
+            "After an account is deleted: a marker made of the random user ID and the deletion time, kept for 7 days so an old sign-in session cannot recreate the account; and Apple transaction records, until two years after the purchase, as described under In-app purchases.",
             "Analytics and crash reports, if you turned them on: for the period set in Google’s settings for our project.",
             "Support emails: only as long as needed to handle your request, unless the law requires us to keep them longer.",
             "Automatic deletion is carried out by scheduled clean-up, so it can run shortly after the dates above."
@@ -415,7 +415,7 @@
           "items": [
             "Do not cheat: no bots, modified apps, automated play, bug exploits or attempts to manipulate rewards, purchases or rankings.",
             "Nicknames are visible to other players. They must not be offensive or hateful, impersonate someone, or contain personal details such as phone numbers, email addresses or home addresses.",
-            "We may reset nicknames, remove scores from leaderboards or limit online features for players who break these rules. You can remove or block other players at any time, and report a nickname to {{supportEmail}}."
+            "We may reset nicknames, remove scores from leaderboards or limit online features for players who break these rules. You can remove, block or report other players in the app at any time, or write to {{supportEmail}}. We review reports and may act on them; please report only in good faith."
           ]
         },
         {
@@ -576,7 +576,7 @@
             "Your profile: nickname, avatar and friend code.",
             "Best scores and stars, Coins, boosters, upgrades, reward and purchase receipts, daily and challenge records, and Bonus Pop records.",
             "Survival runs and all your leaderboard entries.",
-            "Friend connections, invitations, blocks and invite-reward records, on both sides.",
+            "Friend connections, invitations, blocks and invite-reward records, on both sides, and reports you sent or that are about you.",
             "Ad reward records linked to your account."
           ]
         },
@@ -587,7 +587,7 @@
           "items": [
             "Your progress on the phone. It is separate from the account; erase it with Profile → Privacy → Reset progress on this phone, or by deleting the app.",
             "A deletion marker (the random user ID and the deletion time) for 7 days, so an old sign-in session cannot recreate the account.",
-            "Apple transaction records (transaction identifiers, product, dates and the random ID of the deleted account), so the same purchase cannot be redeemed twice and refunds can be handled. They contain no name, email address or payment details.",
+            "Apple transaction records (transaction identifiers, product, dates and the random ID of the deleted account) until two years after the purchase, so the same purchase cannot be redeemed twice and refunds can be handled. They contain no name, email address or payment details.",
             "Analytics and crash reports already sent, if you had turned them on. Google keeps them for the period set for our project. Email us to ask for their deletion.",
             "Information Google AdMob holds about ads you watched, under Google’s own privacy policy.",
             "Emails you sent us, for as long as needed to handle your request."
@@ -633,6 +633,8 @@
             "Phaser 3, the game framework (MIT License).",
             "Capacitor and its App, Haptics and Preferences plugins (MIT License).",
             "Capacitor Community AdMob plugin (MIT License).",
+            "Capgo Native Purchases plugin for in-app purchases (Mozilla Public License 2.0).",
+            "GoogleSignIn for iOS, for Google sign-in (Apache License 2.0).",
             "Firebase SDKs for JavaScript and Apple platforms (Apache License 2.0).",
             "The Google Mobile Ads and User Messaging Platform SDKs are provided by Google under Google's own terms."
           ]
