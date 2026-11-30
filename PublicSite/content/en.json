@@ -18,7 +18,7 @@
     "appStore": "Download on the App Store",
     "factLevels": "50 Adventure levels",
     "factWorlds": "5 dreamy worlds",
-    "factFree": "Free retries, no purchases",
+    "factFree": "Free to play, free retries",
     "factBilingual": "English and العربية",
     "worldsLabel": "The five worlds",
     "backTop": "Back to top",
@@ -52,11 +52,11 @@
             "Drag above the launcher to aim, release to shoot, and match three or more bubbles of the same colour. Bubbles that lose their hold on the ceiling fall for extra points. Bounce shots off the walls and swap your current and next bubble when it helps."
           ],
           "items": [
-            "50 hand-made Adventure levels across five worlds, plus 10 quick Bonus Pop stages.",
+            "50 hand-made Adventure levels across five worlds, plus 10 quick Bonus Pop stages and an endless Survival mode with leaderboards.",
             "Free retries: no lives and no waiting.",
             "Optional rewarded ads only. You never have to watch an ad to play or to retry.",
-            "No real-money purchases. Coins and boosters are earned by playing.",
-            "Comfort settings: reduced motion, colour symbols, an aim guide, and separate music, sound and haptics switches.",
+            "Free to play, with optional in-app purchases (Coins, boosters and upgrades). Every level can be finished without buying anything.",
+            "Comfort settings: five colour themes, reduced motion, bubble symbols, an aim line switch, and separate music, sound and haptics switches.",
             "Fully playable in English and Arabic."
           ]
         },
@@ -65,11 +65,11 @@
           "title": "Privacy at a glance",
           "paragraphs": [],
           "items": [
-            "You can play without an account. Your progress is saved on your iPhone.",
-            "Online features (cloud save, friends, rankings and ad rewards) start only when you choose Connect account.",
-            "We never ask for your name, email address, phone number, contacts, photos or precise location.",
+            "When you start playing, the app asks you to accept a one-time notice and creates a guest account (no name or email). Linking Apple or Google is optional, and Adventure also works offline.",
+            "Your game data is stored in Google Firebase in Dammam, Saudi Arabia; requests pass through Cloudflare.",
+            "Your nickname is visible to friends and on leaderboards. Ads are optional and non-personalised; we do not track you.",
             "Game analytics and crash reports are off unless you switch them on in Settings.",
-            "You can delete your cloud account inside the app at any time, or ask us by email."
+            "You can delete your account inside the app at any time, or ask us by email."
           ]
         },
         {
@@ -101,65 +101,100 @@
           "title": "In short",
           "paragraphs": [],
           "items": [
-            "Playing needs no account. Progress, settings and earned items are saved on your device.",
-            "We never ask for your name, email address, phone number, contacts, photos or precise location.",
-            "Online features are optional and start only when you tap Connect account. They run on Google Firebase.",
-            "Ads are optional rewarded videos from Google AdMob. We ask Google for non-personalised ads only.",
-            "Game analytics and crash reports are off by default; you decide whether to switch them on.",
-            "You can delete your cloud account inside the app at any time."
+            "When you start playing, the app asks you to accept a one-time guest notice and then creates a guest account for your phone. It has a random ID and no name or email.",
+            "Linking Sign in with Apple or Google is optional. It keeps your progress if you change phones.",
+            "Your game data is stored in Google Firebase, with our main database in Dammam, Saudi Arabia. Requests to our game server pass through Cloudflare.",
+            "Your nickname is visible to your friends and on leaderboards. We never show your email address or Apple or Google account.",
+            "Ads are optional rewarded videos from Google AdMob, non-personalised only. We do not track you across other companies’ apps and websites.",
+            "In-app purchases are processed by Apple. We keep a record of what you bought so we can deliver and restore it; we never see your payment details.",
+            "Game analytics and crash reports are off until you turn them on.",
+            "You can delete your account in the app at any time."
           ]
         },
         {
           "id": "on-your-device",
           "title": "Information kept on your device",
           "paragraphs": [
-            "Most of bubbulies works entirely on your iPhone. The app saves the following in its own storage on your device. It is not sent to us unless you connect an online account, as described in the next section."
+            "The app saves the following in its own storage on your iPhone. It stays on the device unless it is part of the online features described below."
           ],
           "items": [
-            "Level progress: stars, scores, attempts and play statistics.",
-            "Coins, boosters and cosmetic items earned while playing as a device guest.",
-            "Settings: language, music, sound effects, haptics, reduced motion, colour symbols and the aim guide.",
-            "Your colour theme (Classic or Ocean).",
-            "Your choices about game analytics and crash reports.",
-            "References to ad rewards that are still being confirmed, so they are not lost if the app closes.",
-            "If you are connected: copies of rankings, your friends list and daily challenges, kept for up to one day so the game does not download them again and again."
+            "Level progress: stars, challenge stars, scores, attempts, trophies and play statistics.",
+            "Settings: language, music, sound effects, haptics, reduced motion, bubble symbols, the aim line switch and your colour theme.",
+            "Whether and when you accepted the guest notice, and your choices about game analytics and crash reports.",
+            "References to ad rewards and purchases that are still being confirmed, so they are not lost if the app closes.",
+            "A random marker for this installation of the app (see “Friends, invitations and invite rewards”).",
+            "Copies of rankings, your friends list and daily challenges, kept for up to one day so the game does not download them again and again."
           ]
         },
         {
           "id": "theme-question",
           "title": "The theme question",
           "paragraphs": [
-            "When you first open the game, it can ask whether you would like a “male” or “female” style. Your answer is used once to choose a colour theme and is then discarded. Only the resulting theme (Classic or Ocean) is saved, and only on your device. The answer itself is never stored, never sent to us or anyone else, and never used for advertising or analytics. You can skip the question and change the theme at any time in Settings."
+            "When you first open the game, it can ask whether you would like a “male” or “female” style. Your answer is used once to choose a colour theme (Ocean blue or Bubblegum) and is then discarded. Only the resulting theme is saved, and only on your device. The answer itself is never stored, never sent to us or anyone else, and never used for advertising or analytics. You can skip the question and choose any of the five themes at any time in Settings."
+          ],
+          "items": []
+        },
+        {
+          "id": "guest-account",
+          "title": "Playing as a guest",
+          "paragraphs": [
+            "On first launch, the app shows a one-time notice. You can accept it or continue with Apple or Google instead. If you tap I agree, bubbulies creates an anonymous guest account for this phone with Google Firebase Authentication. It has a random ID and contains no name, email address or phone number. Your progress, Coins and purchases are tied to this guest account, and every online feature works with it.",
+            "If you don’t link Apple or Google and you delete the app, change phones or clear the app’s data, your guest progress, Coins and purchases can’t be recovered. We record when you accepted this notice (the notice version, our server’s time and your device’s time) on your device and on your guest account. You can link an Apple or Google account anytime in Profile to keep everything, or delete your guest account in Profile."
           ],
           "items": []
         },
         {
           "id": "online-account",
-          "title": "Optional online account",
+          "title": "Information stored with your account",
           "paragraphs": [
-            "If you open Profile and tap Connect account, the app creates a guest account with Google Firebase Authentication. You can then link it to Sign in with Apple so your progress can be restored on another device. We do not request your name or email address from Apple.",
-            "While you are connected, the following is stored with your account on Firebase:"
+            "For your guest or linked account, the following is stored in Google Firebase (Cloud Firestore and Authentication):"
           ],
           "items": [
-            "Account identifiers: a random Firebase user ID and, if you link Apple, the account identifier Apple provides for bubbulies.",
-            "Your nickname (2 to 20 characters) and built-in avatar, if you set them, and a random friend code.",
+            "Account identifiers: the random Firebase user ID and, if you link Apple or Google, the account identifier that provider gives bubbulies.",
+            "Your nickname, built-in avatar and a random friend code.",
             "For each level, only your best score and best star rating. Every other attempt, time and score stays on your device.",
-            "Short-lived run records used to verify level completions, prevent duplicate rewards and check daily and weekly challenges. They hold the level, stars and counters such as bubbles matched and dropped, not your score. They are deleted automatically 8 days after they are created. Unfinished level attempts (the board and shots needed to approve a booster or continue) are also deleted 8 days after their last update.",
-            "Your Coin and booster balance and a receipt for each reward or spend (amounts only, no gameplay detail).",
+            "Short-lived run records used to verify level completions, prevent duplicate rewards and check daily and weekly challenges (the level, stars and counters such as bubbles matched, not your score), and unfinished level attempts needed to approve a booster or continue.",
+            "Your Coin, booster and upgrade balance (including your aim line and next-bubble slots) and a receipt for each reward, spend or purchase.",
             "Daily records (the free daily gift and eligible replays) and challenge rewards you have claimed.",
-            "Bonus Pop attempts and replays, deleted 30 days after the attempt expires. Your first-completion record and best Bonus Pop score stay with your account.",
-            "Ranked Timed and Endless runs: the challenge, your shots and the score our server calculates. Run evidence is kept for 90 days to review fair play. Your best ranking entries stay while your account exists.",
-            "Friends: your friend connections, invitations (which expire after 7 days) and the players you have blocked.",
-            "Ad reward records, described in the advertising section.",
+            "Bonus Pop attempts and replays, and your first-completion record and best Bonus Pop score.",
+            "Survival runs: the challenge, your shots and the score our server calculates, and your leaderboard entries.",
+            "Friends: your friend connections, invitations, blocks and invite-reward records.",
+            "Ad reward records and purchase records, described below.",
             "Request counters used to prevent abuse."
           ]
         },
         {
-          "id": "rankings-and-friends",
-          "title": "Rankings and friends",
+          "id": "sign-in",
+          "title": "Sign in with Apple and Google",
           "paragraphs": [
-            "Rankings show the top 50 players on each board, plus your own position. Each row shows a player name and a score. The name is the nickname you choose in the game. Other players never see your email address or Apple ID.",
-            "Your nickname and avatar are visible to your friends and to players you send an invitation to or receive one from. Your profile is not otherwise public. bubbulies has no chat. You can remove or block a player at any time."
+            "Linking is optional and keeps the same account, so nothing is moved or copied. With Sign in with Apple, bubbulies asks Apple for no name and no email address. With Google, Google always shares your basic profile (name, email address and profile picture link) with the app’s sign-in service; Firebase Authentication keeps it on your account record because Google requires it. bubbulies does not show it to anyone, does not use it for marketing and does not copy it into the game database. It is deleted when you delete your account."
+          ],
+          "items": []
+        },
+        {
+          "id": "rankings-and-friends",
+          "title": "Nicknames, leaderboards and friends",
+          "paragraphs": [
+            "Nicknames are unique (2 to 20 letters, numbers or simple punctuation). Your nickname is shown on the public leaderboards, to your friends, and to players you send an invitation to or receive one from. Until you choose one, leaderboards show an automatic alias such as “Player 1a2b”. Leaderboards show the top 50 players on each board, plus your own position. Your friends can see your level progress, stars, best Survival score and trophies. Other players never see your email address, Apple ID or Google account.",
+            "bubbulies has no chat. You can remove or block a player at any time. Please don’t use personal details in your nickname."
+          ],
+          "items": []
+        },
+        {
+          "id": "invitations",
+          "title": "Friends, invitations and invite rewards",
+          "paragraphs": [
+            "You can invite a friend with a link to {{siteHost}}/i/… that contains your friend code. When a new player opens your link, the app sends a friend request and records that they came from your invitation. If they then win their first level, you receive 200 Coins (at most 10 times a month).",
+            "To stop people inviting themselves, the app keeps a random marker for its installation and sends only a one-way hash of it with invitations. It is not a device or advertising identifier and cannot be used to identify you. Invite-reward records are deleted with either account."
+          ],
+          "items": []
+        },
+        {
+          "id": "purchases",
+          "title": "In-app purchases",
+          "paragraphs": [
+            "If you buy something in bubbulies, Apple processes the payment. We receive and store the Apple transaction identifiers, the product, the date, the environment (sandbox or live) and what we added to your account, so we can deliver your purchase, restore “forever” items and handle refunds. A random value derived from your account ID is sent to Apple with each purchase so it is credited to the right account. We do not receive your name, email address, Apple ID or payment details.",
+            "Your purchase receipts are deleted when you delete your account. To prevent the same purchase from being redeemed twice and to process refunds, we keep the Apple transaction record (transaction identifiers, product, dates and the random ID of the account it was granted to) after deletion, for as long as Apple can still refund or revoke it."
           ],
           "items": []
         },
@@ -167,11 +202,11 @@
           "id": "advertising",
           "title": "Optional rewarded ads",
           "paragraphs": [
-            "bubbulies shows only optional rewarded video ads, and only after you tap a clearly labelled button that states the reward (Coins, a booster or a continue). There are no banner ads and no forced ads, and you never have to watch an ad to play or retry. Ad rewards need a connected account, because our server confirms each reward with Google before it is added.",
-            "Ads are provided by Google AdMob. When an ad is requested or shown, Google's Mobile Ads SDK may collect information such as your device's IP address (used to estimate a general location), device and app information, ad interactions and diagnostic data, as described in Google's privacy policy. To confirm a reward, we give Google your Firebase user ID and a one-time attempt reference; Google returns them to our server with a signed receipt.",
-            "Non-personalised ads: bubbulies asks Google for non-personalised ads only. Ads are not chosen based on your activity in other apps and websites. Google may still use information to show ads that suit the content, limit how often you see an ad, prevent fraud and measure ad performance.",
-            "Consent: before any ad loads, the app uses Google's User Messaging Platform to show the consent messages required where you live. That covers the European Economic Area, the United Kingdom and Switzerland, and US states with consumer-privacy laws. You can review or change your choices at any time in Settings → Privacy and account → Advertising privacy choices.",
-            "Tracking: bubbulies does not itself show Apple's App Tracking Transparency prompt. If a tracking request is ever shown for bubbulies, for example as part of Google's consent message, declining has no effect on gameplay or rewards. You can change this at any time in iOS Settings → Privacy & Security → Tracking."
+            "bubbulies shows only optional rewarded video ads, and only after you tap a clearly labelled button that states the reward (Coins, a booster, a continue or an aim-line level). There are no banner ads and no forced ads, and you never have to watch an ad to play or retry. Our server confirms each reward with Google before it is added.",
+            "Ads are provided by Google AdMob. When an ad is requested or shown, Google’s Mobile Ads SDK may collect information such as your device’s IP address (used to estimate a general location), device and app identifiers and information, ad interactions and diagnostic data, as described in Google’s privacy policy. To confirm a reward, we give Google your Firebase user ID and a one-time attempt reference; Google returns them to our server with a signed receipt.",
+            "Non-personalised ads: bubbulies asks Google for non-personalised ads only, rated for a general audience. Ads are not chosen based on your activity in other apps and websites. Google may still use information to show ads that suit the content, limit how often you see an ad, prevent fraud and measure ad performance.",
+            "Consent: before any ad loads, the app uses Google’s User Messaging Platform to show the consent messages required where you live. That covers the European Economic Area, the United Kingdom and Switzerland, and US states with consumer-privacy laws. You can review or change your choices at any time in Profile → Privacy → Advertising privacy choices.",
+            "Tracking: bubbulies does not track you and does not show Apple’s App Tracking Transparency prompt, so the app cannot access your device’s advertising identifier."
           ],
           "items": []
         },
@@ -182,22 +217,23 @@
             "Settings → Optional sharing has two switches. Both are off until you turn them on:"
           ],
           "items": [
-            "Game analytics (Google Analytics for Firebase): play and session measurements such as first launch, session starts, play time, and which reward offers were shown or used, linked to an app-instance identifier. Google signals and ad-personalisation signals are switched off.",
+            "Game analytics (Google Analytics for Firebase): play and session measurements such as first launch, session starts, play time, mode and level, and which reward offers were shown or used, linked to an app-instance identifier, not to your account. Google signals and ad-personalisation signals are switched off.",
             "Crash reports (Firebase Crashlytics): crash and device details, such as the device model, iOS version and what the app was doing when it crashed, to help us fix problems.",
-            "Turning a switch off stops new collection. Information already sent is kept by Google for the period set for our Firebase project, and it is not deleted automatically when you delete your account. Email us if you want it deleted."
+            "Turning a switch off stops new collection. Information already sent is kept by Google for the period set for our Firebase project (at most 14 months for analytics, 90 days for crash reports), and it is not deleted automatically when you delete your account. Email us if you want it deleted."
           ]
         },
         {
           "id": "service-providers",
           "title": "Service providers",
           "paragraphs": [
-            "We use these providers. Their own privacy policies are linked at the end of this page."
+            "We use these providers. They process information for us under their terms, and their own privacy policies are linked at the end of this page."
           ],
           "items": [
-            "Google Firebase (Authentication, Cloud Firestore, Cloud Functions, App Check, Remote Config, Analytics and Crashlytics) runs the online features for us. While you are connected, the app downloads game settings such as active reward offers from Remote Config. Remote Config receives basic app and device information, for example the app version and language.",
-            "App Check uses Apple's App Attest (or DeviceCheck) to confirm that requests come from the genuine bubbulies app. It does not use your personal details.",
+            "Google Firebase (Authentication, Cloud Firestore, App Check, Remote Config, and, only if you turn them on, Analytics and Crashlytics) stores your account and game data. While online features are on, the app downloads game settings from Remote Config, which receives basic app and device information such as the app version, language and a Firebase installation ID.",
+            "Cloudflare, Inc. runs our game server code on its global network. Every request from the app to our server passes through it. Cloudflare processes your IP address, your app’s sign-in token (which contains your account ID) and the game request (for example a level result, your nickname or a friend code) at the Cloudflare location nearest to you, only to run the game and protect it from abuse. It keeps short-lived request counters linked to your account ID for at most two days. We do not keep request logs at Cloudflare. Cloudflare acts as our service provider (data processor).",
+            "App Check uses Apple’s App Attest (or DeviceCheck) to confirm that requests come from the genuine bubbulies app. It does not use your personal details.",
             "Google AdMob provides the optional rewarded ads.",
-            "Apple provides Sign in with Apple and App Store distribution.",
+            "Apple provides Sign in with Apple, in-app purchases and App Store distribution. Google provides Google sign-in.",
             "GitHub hosts this website."
           ]
         },
@@ -205,7 +241,8 @@
           "id": "international",
           "title": "Where information is processed",
           "paragraphs": [
-            "Firebase and AdMob are operated by Google, so online information may be processed in the United States and other countries where Google operates. Google's data-processing terms include safeguards for these international transfers."
+            "Our main database (Cloud Firestore) is located in Dammam, Saudi Arabia (Google Cloud region me-central2). Sign-in (Firebase Authentication), app verification (App Check), Remote Config, AdMob, Analytics and Crashlytics are Google’s global services and may process information in the United States and other countries where Google operates. Cloudflare processes requests at the data centre nearest to you. These providers’ data-processing terms include safeguards for international transfers.",
+            "Offline play of Adventure levels does not contact Google Firebase or Cloudflare."
           ],
           "items": []
         },
@@ -214,11 +251,11 @@
           "title": "Why we use information",
           "paragraphs": [],
           "items": [
-            "To run the game and the online features you choose to use (to provide the service you asked for).",
-            "To keep Coins, rewards and rankings fair and to prevent cheating and abuse (our legitimate interest in a fair, secure game).",
+            "To run the game and the online features you use: your account, cloud progress, friends, leaderboards, rewards and purchases (to provide the service you asked for).",
+            "To keep Coins, rewards, purchases and rankings fair and to prevent cheating and abuse (our legitimate interest in a fair, secure game).",
             "To show optional ads and confirm their rewards (your consent where the law requires it; otherwise providing the reward you asked for).",
             "Game analytics and crash reports (only with your consent, which you can withdraw at any time).",
-            "To answer messages you send us and to meet legal obligations."
+            "To answer messages you send us and to meet legal obligations, for example tax and consumer-law records kept by Apple and us."
           ]
         },
         {
@@ -227,21 +264,22 @@
           "paragraphs": [],
           "items": [
             "Device data: until you reset it, delete the app, or the app replaces it. Cached rankings, friends and challenges are refreshed after one day.",
-            "Cloud account data (profile, best scores, Coins, receipts, friends, rankings and claimed rewards): until you delete your account.",
+            "Account data (profile, nickname, best scores, Coins, receipts, friends, leaderboard entries, claimed rewards, purchase receipts and invite records): until you delete your account. A guest account that is no longer reachable (for example after you deleted the app without linking it) stays until you ask us to delete it; we may delete guest accounts that have been inactive for a long time.",
             "Level run records and unfinished attempts: deleted automatically 8 days after they are created or last updated.",
-            "Bonus Pop attempts and ranked challenges: 30 days after they expire. Ranked run evidence: 90 days.",
-            "After an account is deleted: a marker made of the random user ID and the deletion time, kept for 7 days so an old sign-in session cannot recreate the account.",
-            "Analytics and crash reports, if you turned them on: for the period set in Google's settings for our project.",
+            "Bonus Pop attempts and Survival challenges: 30 days after they expire. Survival run evidence: 90 days. Friend invitations: 7 days.",
+            "Cloudflare request counters: at most two days.",
+            "After an account is deleted: a marker made of the random user ID and the deletion time, kept for 7 days so an old sign-in session cannot recreate the account; and Apple transaction records, as described under In-app purchases.",
+            "Analytics and crash reports, if you turned them on: for the period set in Google’s settings for our project.",
             "Support emails: only as long as needed to handle your request, unless the law requires us to keep them longer.",
-            "Automatic deletion is carried out by scheduled clean-up in the database, so it can run shortly after the dates above."
+            "Automatic deletion is carried out by scheduled clean-up, so it can run shortly after the dates above."
           ]
         },
         {
           "id": "your-choices-and-rights",
           "title": "Your choices and rights",
           "paragraphs": [
-            "You can play offline without an account, keep analytics and crash reports off, change your ad choices, export your device save (Settings → Privacy and account → Request a copy of your data), reset it (Reset progress on this device), and delete your cloud account in the app.",
-            "Depending on where you live, you may have the right to access, correct, delete or receive a copy of your information, to object to or restrict its use, to withdraw consent, and to opt out of the “sale” or “sharing” of information or targeted advertising as defined by some US state laws. To make a request, email {{supportEmail}}. We may ask for information that shows the account is yours, such as your friend code. We reply within one month, or sooner if your local law requires it. If you disagree with our answer, you can ask us to reconsider it, and you can complain to your local data-protection authority."
+            "You can play Adventure offline, keep analytics and crash reports off, change your ad choices, export your progress to a file (Settings → Backup → Export), reset it (Profile → Privacy → Reset progress on this phone), and delete your account in the app.",
+            "Depending on where you live, you may have the right to access, correct, delete or receive a copy of your information, to object to or restrict its use, to withdraw consent, and to opt out of the “sale” or “sharing” of information or targeted advertising as defined by some US state laws. We do not sell your information. To make a request, email {{supportEmail}}. We may ask for information that shows the account is yours, such as your nickname or friend code. We reply within one month, or sooner if your local law requires it. If you disagree with our answer, you can ask us to reconsider it, and you can complain to your local data-protection authority, including the Saudi Data and AI Authority (SDAIA) in Saudi Arabia."
           ],
           "items": []
         },
@@ -249,7 +287,7 @@
           "id": "children",
           "title": "Children",
           "paragraphs": [
-            "bubbulies is a general-audience game for players aged {{minimumAge}} and over. It is not directed at children under 13, and we do not knowingly collect personal information from children under 13. Ads are requested for a general audience, are not marked as child-directed, and are limited to content rated for general audiences. If you believe a child under 13 has created an online account or sent us information, contact us and we will delete it."
+            "bubbulies is a general-audience game for players aged {{minimumAge}} and over. It is not directed at children under 13, and we do not knowingly collect personal information from children under 13. Ads are requested for a general audience, are not marked as child-directed, and are limited to content rated for general audiences. If you believe a child under 13 has created an account or sent us information, contact us and we will delete it."
           ],
           "items": []
         },
@@ -257,7 +295,7 @@
           "id": "security",
           "title": "Security",
           "paragraphs": [
-            "Online information is sent over encrypted connections. The app cannot write to the database directly: only our server functions can change Coins, scores, rankings or friends, and each request is checked against your signed-in account and App Check. No system is perfectly secure, but we work to protect your information."
+            "Online information is sent over encrypted connections. The app cannot write to the database directly: only our game server can change Coins, purchases, scores, rankings or friends, and each request is checked against your signed-in account and App Check. No system is perfectly secure, but we work to protect your information."
           ],
           "items": []
         },
@@ -265,7 +303,7 @@
           "id": "this-website",
           "title": "This website",
           "paragraphs": [
-            "{{siteHost}} has no cookies, analytics, scripts, forms or embedded third-party content. It is hosted by GitHub Pages. GitHub records visitors' IP addresses for security, as described in its privacy statement."
+            "{{siteHost}} has no cookies, analytics, scripts, forms or embedded third-party content. It is hosted by GitHub Pages. GitHub records visitors’ IP addresses for security, as described in its privacy statement."
           ],
           "items": []
         },
@@ -273,7 +311,7 @@
           "id": "changes",
           "title": "Changes to this policy",
           "paragraphs": [
-            "When the app's use of information changes, we will update this page and its effective date before the change takes effect. Where a change is significant, we will also tell you in the app or on its App Store page."
+            "When the app’s use of information changes, we will update this page and its effective date before the change takes effect. Where a change is significant, we will also tell you in the app or on its App Store page."
           ],
           "items": []
         },
@@ -290,13 +328,13 @@
     "terms": {
       "title": "Terms of Use",
       "navTitle": "Terms",
-      "summary": "The rules for playing bubbulies, including Coins and rewards, optional ads, accounts and fair play.",
+      "summary": "The rules for playing bubbulies, including guest accounts, Coins, in-app purchases, optional ads, friends and fair play.",
       "sections": [
         {
           "id": "agreement",
           "title": "About these terms",
           "paragraphs": [
-            "These terms apply when you download or play bubbulies. bubbulies is provided by {{seller}} (“we”, “us”). By playing, you agree to these terms and to our Privacy Policy. Apple's Standard End User License Agreement (linked below) also applies to apps from the App Store; these terms add to it."
+            "These terms apply when you download or play bubbulies. bubbulies is provided by {{seller}} (“we”, “us”). By playing, you agree to these terms and to our Privacy Policy. Apple’s Standard End User License Agreement (linked below) also applies to apps from the App Store; these terms add to it."
           ],
           "items": []
         },
@@ -304,7 +342,7 @@
           "id": "age",
           "title": "Age",
           "paragraphs": [
-            "bubbulies is for players aged {{minimumAge}} and over. If you are under the age of majority where you live, please read these terms with a parent or guardian."
+            "bubbulies is for players aged {{minimumAge}} and over. If you are under the age of majority where you live, please read these terms with a parent or guardian, and ask them before making any purchase."
           ],
           "items": []
         },
@@ -317,14 +355,33 @@
           "items": []
         },
         {
+          "id": "guest-accounts",
+          "title": "Guest accounts and your progress",
+          "paragraphs": [
+            "If you play without linking an Apple or Google account, bubbulies creates a guest account for this device after you accept a one-time notice. Your progress, Coins and purchases are tied to it. If you delete the app, change phones or clear the app’s data without linking an account first, that guest progress, Coins and purchases can’t be recovered, and you accept responsibility for that. You can link an account anytime in Profile to keep everything safe."
+          ],
+          "items": []
+        },
+        {
           "id": "coins-and-rewards",
           "title": "Coins, boosters and rewards",
           "paragraphs": [],
           "items": [
-            "bubbulies has no real-money purchases. Coins, boosters and cosmetic items are earned by playing or by choosing to watch an optional ad.",
-            "They have no cash value. They cannot be sold, transferred, or exchanged for money or anything outside the game, and they are not your property.",
-            "Items earned as a device guest stay on that device. Your cloud account has its own balance, confirmed by our server; device and cloud balances are not merged.",
-            "An ad reward may stay pending until our server confirms it with Google. We may correct balances that result from errors, bugs or abuse."
+            "Coins, boosters, aim-line levels, next-bubble slots and cosmetic items are virtual items. You can earn them by playing, by choosing to watch an optional ad, or receive them through an in-app purchase.",
+            "Virtual items have no cash value. They cannot be sold, transferred, or exchanged for money or anything outside the game. You receive a licence to use them in the game; they are not your property.",
+            "Items you earn while offline stay on that device. Your account balance is confirmed by our server; device and account balances are not merged.",
+            "An ad reward or purchase may stay pending until our server confirms it. We may correct balances that result from errors, bugs, refunds or abuse."
+          ]
+        },
+        {
+          "id": "purchases",
+          "title": "In-app purchases",
+          "paragraphs": [],
+          "items": [
+            "bubbulies is free to play and offers optional in-app purchases: Coin packs, booster packs, a once-per-account starter offer, aim-line upgrades and extra next-bubble slots. Prices are shown in the Shop in your local currency before you buy.",
+            "Purchases are made through Apple and charged to your Apple Account. Apple’s terms apply to payment and refunds; refund requests go to Apple (reportaproblem.apple.com). If Apple refunds a purchase, we remove what it added, as far as it has not been spent.",
+            "Consumable items (Coins, boosters, aim-line skips and the starter offer) are used up and are not restored. “Forever” items (the full aim line and all next-bubble slots) can be restored on your account with Restore Purchases in the Shop.",
+            "Purchases are linked to your bubbulies account. Purchases on an unlinked guest account are lost if that guest account can no longer be reached (see “Guest accounts and your progress”). Nothing you buy changes Survival rankings, which always use the same standard rules for everyone."
           ]
         },
         {
@@ -337,9 +394,17 @@
         },
         {
           "id": "accounts",
-          "title": "Online accounts",
+          "title": "Accounts",
           "paragraphs": [
-            "Online accounts are optional. Keep your Apple ID secure, because anyone who can sign in with it can use your bubbulies account. You can delete your account at any time (see the Account deletion page). We may suspend or delete accounts that break these terms."
+            "Keep your Apple or Google account secure, because anyone who can sign in with it can use your bubbulies account. You can delete your account in the app at any time (see the Account deletion page). We may suspend or delete accounts that break these terms."
+          ],
+          "items": []
+        },
+        {
+          "id": "friends-and-invitations",
+          "title": "Friends, invitations and invite rewards",
+          "paragraphs": [
+            "You can add friends by nickname or invite them with a link. When a new player you invited wins their first level, you may receive an invite reward in Coins, up to a monthly limit. Invite rewards are for real new players only: inviting yourself, using several accounts or devices to earn rewards, or trading invitations is not allowed, and such rewards may be removed."
           ],
           "items": []
         },
@@ -348,16 +413,16 @@
           "title": "Fair play and nicknames",
           "paragraphs": [],
           "items": [
-            "Do not cheat: no bots, modified apps, automated play, bug exploits or attempts to manipulate rewards or rankings.",
-            "Nicknames must not be offensive or hateful, impersonate someone, or contain personal details such as phone numbers or addresses.",
-            "We may reset nicknames, remove scores from rankings or limit online features for players who break these rules. You can remove or block other players at any time."
+            "Do not cheat: no bots, modified apps, automated play, bug exploits or attempts to manipulate rewards, purchases or rankings.",
+            "Nicknames are visible to other players. They must not be offensive or hateful, impersonate someone, or contain personal details such as phone numbers, email addresses or home addresses.",
+            "We may reset nicknames, remove scores from leaderboards or limit online features for players who break these rules. You can remove or block other players at any time, and report a nickname to {{supportEmail}}."
           ]
         },
         {
           "id": "changes-to-the-game",
           "title": "Changes and availability",
           "paragraphs": [
-            "We may update, change or remove game features, levels, rewards and online services. Online features need an internet connection and may sometimes be unavailable. If we permanently stop the online services, we will try to give notice in the app first."
+            "We may update, change or remove game features, levels, rewards, prices and online services. Online features need an internet connection and may sometimes be unavailable. If we permanently stop the online services, we will try to give notice in the app first."
           ],
           "items": []
         },
@@ -373,7 +438,7 @@
           "id": "disclaimer",
           "title": "Disclaimer and liability",
           "paragraphs": [
-            "bubbulies is a free game provided “as is” and “as available”, to the extent the law allows. We are not responsible for indirect or consequential losses, or for loss of in-game progress or items, except where the law does not allow us to exclude or limit that responsibility. Nothing in these terms limits rights you have under consumer-protection laws that cannot be excluded."
+            "bubbulies is provided “as is” and “as available”, to the extent the law allows. We are not responsible for indirect or consequential losses, or for loss of in-game progress or items, including the loss of an unlinked guest account, except where the law does not allow us to exclude or limit that responsibility. Nothing in these terms limits rights you have under consumer-protection laws that cannot be excluded."
           ],
           "items": []
         },
@@ -381,7 +446,7 @@
           "id": "governing-law",
           "title": "Governing law",
           "paragraphs": [
-            "These terms are subject to the law that applies to you, including the mandatory consumer and privacy protections of the place where you live. They do not choose a particular country's law or an exclusive court."
+            "These terms are subject to the law that applies to you, including the mandatory consumer and privacy protections of the place where you live. They do not choose a particular country’s law or an exclusive court."
           ],
           "items": []
         },
@@ -397,7 +462,7 @@
           "id": "changes",
           "title": "Changes to these terms",
           "paragraphs": [
-            "If we change these terms, we will update this page and its effective date. Continuing to play after a change means you accept the updated terms."
+            "If we change these terms, we will update this page and its effective date, and tell you in the app if the change is significant. Continuing to play after a change means you accept the updated terms."
           ],
           "items": []
         },
@@ -447,7 +512,7 @@
           "id": "progress",
           "title": "Progress and new devices",
           "paragraphs": [
-            "Progress is saved on your iPhone. Deleting the app also deletes progress that has not been saved to an online account. To keep your progress on a new device, open Profile, tap Connect account, then link Sign in with Apple. You can also save a copy of your device data from Settings → Privacy and account → Request a copy of your data."
+            "Your progress, Coins and purchases belong to your account. A guest account lives only on this phone: if you delete the app or change phones without linking it, it can’t be recovered. To keep everything, open Profile, tap Create account and continue with Apple or Google. You can also save your progress to a file in Settings → Backup → Export."
           ],
           "items": []
         },
@@ -455,7 +520,7 @@
           "id": "retries-and-purchases",
           "title": "Retries and purchases",
           "paragraphs": [
-            "Retries are free, and there are no lives to wait for. bubbulies has no real-money purchases, so there is nothing to buy, restore or refund."
+            "Retries are free, and there are no lives to wait for. In-app purchases are optional and processed by Apple. If a purchase doesn’t appear, open the Shop again while online: it is delivered automatically. “Forever” items come back with Restore Purchases in the Shop. Refunds are handled by Apple at reportaproblem.apple.com."
           ],
           "items": []
         },
@@ -463,7 +528,7 @@
           "id": "ad-rewards",
           "title": "Ad rewards",
           "paragraphs": [
-            "Ads are optional and need an internet connection and a connected account. After an ad, the reward can show as pending for a short while until our server confirms it; it will arrive even if you close the app. You do not need to watch the ad again. If no ad loads, try again later; normal play is never blocked."
+            "Ads are optional and need an internet connection. After an ad, the reward can show as pending for a short while until our server confirms it; it will arrive even if you close the app. You do not need to watch the ad again. If no ad loads, try again later; normal play is never blocked."
           ],
           "items": []
         },
@@ -471,7 +536,7 @@
           "id": "comfort",
           "title": "Comfort and accessibility",
           "paragraphs": [
-            "In Settings you can switch music, sound effects and haptics on or off separately, reduce motion, show colour symbols on bubbles, turn the aim guide on or off, and choose English or Arabic."
+            "In Settings you can switch music, sound effects and haptics on or off separately, reduce motion, show symbols on bubbles, turn the aim line on or off, choose one of five colour themes, and choose English or Arabic."
           ],
           "items": []
         },
@@ -479,7 +544,7 @@
           "id": "privacy-and-deletion",
           "title": "Privacy and deleting data",
           "paragraphs": [
-            "Your privacy choices are in Settings → Privacy and account. To delete your cloud account, see the Account deletion page. To erase progress on your iPhone, use Reset progress on this device."
+            "Your privacy choices are in Settings → Optional sharing and in Profile → Privacy. To delete your account, see the Account deletion page. To erase progress on your iPhone, use Profile → Privacy → Reset progress on this phone."
           ],
           "items": []
         }
@@ -488,18 +553,18 @@
     "account-deletion": {
       "title": "Account deletion",
       "navTitle": "Delete account",
-      "summary": "How to delete your bubbulies cloud account in the app or by email, what is deleted and what is kept.",
+      "summary": "How to delete your bubbulies account (guest or linked) in the app or by email, what is deleted and what is kept.",
       "sections": [
         {
           "id": "in-the-app",
           "title": "Delete your account in the app",
           "paragraphs": [],
           "items": [
-            "Open bubbulies and tap Profile.",
-            "Tap Delete cloud account.",
-            "If your account is linked to Apple, sign in with Apple again when asked. For your security, deletion needs a sign-in from the last few minutes.",
-            "Tick the confirmation box, type DELETE and confirm.",
-            "Deletion starts straight away. When it finishes, the app shows “Cloud account deleted”."
+            "Open bubbulies and tap Profile (top of the Home screen), then the Account tab.",
+            "Tap Delete account. This works for guest accounts and for accounts linked to Apple or Google.",
+            "If your account is linked to Apple or Google, confirm your sign-in when asked (Confirm with Apple or Confirm with Google). For your security, deletion needs a sign-in from the last few minutes.",
+            "Tick the confirmation box, type DELETE and tap Delete my account permanently.",
+            "Deletion starts straight away. When it finishes, the app shows “Your account was deleted”."
           ]
         },
         {
@@ -507,11 +572,11 @@
           "title": "What is deleted",
           "paragraphs": [],
           "items": [
-            "Your Firebase account and its sign-in links. Your Sign in with Apple authorisation for bubbulies is revoked.",
+            "Your Firebase account and its sign-in links, including the name and email address Google shared at sign-in. Your Sign in with Apple authorisation for bubbulies is revoked.",
             "Your profile: nickname, avatar and friend code.",
-            "Best scores and stars, Coins, boosters, reward receipts, daily and challenge records, and Bonus Pop records.",
-            "Ranked runs and all your ranking entries.",
-            "Friend connections, invitations and blocks, on both sides.",
+            "Best scores and stars, Coins, boosters, upgrades, reward and purchase receipts, daily and challenge records, and Bonus Pop records.",
+            "Survival runs and all your leaderboard entries.",
+            "Friend connections, invitations, blocks and invite-reward records, on both sides.",
             "Ad reward records linked to your account."
           ]
         },
@@ -520,10 +585,11 @@
           "title": "What is kept",
           "paragraphs": [],
           "items": [
-            "Your device save. It is separate from the cloud account; erase it with Settings → Privacy and account → Reset progress on this device, or by deleting the app.",
+            "Your progress on the phone. It is separate from the account; erase it with Profile → Privacy → Reset progress on this phone, or by deleting the app.",
             "A deletion marker (the random user ID and the deletion time) for 7 days, so an old sign-in session cannot recreate the account.",
+            "Apple transaction records (transaction identifiers, product, dates and the random ID of the deleted account), so the same purchase cannot be redeemed twice and refunds can be handled. They contain no name, email address or payment details.",
             "Analytics and crash reports already sent, if you had turned them on. Google keeps them for the period set for our project. Email us to ask for their deletion.",
-            "Information Google AdMob holds about ads you watched, under Google's own privacy policy.",
+            "Information Google AdMob holds about ads you watched, under Google’s own privacy policy.",
             "Emails you sent us, for as long as needed to handle your request."
           ]
         },
@@ -531,8 +597,8 @@
           "id": "by-email",
           "title": "Ask us by email",
           "paragraphs": [
-            "If you cannot use the app, email {{supportEmail}} with the subject “Delete my bubbulies account”. Include your friend code if you have one (Profile → Friends). We may ask for information that shows the account is yours. We will delete the account within one month and reply to confirm.",
-            "If your account is linked to Apple, the quickest way is to reinstall bubbulies, sign in with Apple and delete the account in the app. A guest account that was never linked can only be identified from its device. If you no longer have that device, we may not be able to find the account."
+            "If you cannot use the app, email {{supportEmail}} with the subject “Delete my bubbulies account”. Include your nickname or friend code if you have one (Profile → Friends). We may ask for information that shows the account is yours. We will delete the account within one month and reply to confirm.",
+            "If your account is linked to Apple or Google, the quickest way is to reinstall bubbulies, sign in again and delete the account in the app. A guest account that was never linked can only be identified from its device. If you no longer have that device, we may not be able to find the account."
           ],
           "items": []
         }

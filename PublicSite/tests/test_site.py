@@ -115,9 +115,9 @@ class BuiltSite(unittest.TestCase):
         self.assertNotIn("{{", json.dumps(bundle, ensure_ascii=False))
 
     def test_effective_date_is_shown(self):
-        self.assertIn('datetime="2026-11-23"', self.page("en/privacy/index.html"))
-        self.assertIn("23 November 2026", self.page("en/terms/index.html"))
-        self.assertIn("23 نوفمبر 2026", self.page("ar/privacy/index.html"))
+        self.assertIn('datetime="2026-11-30"', self.page("en/privacy/index.html"))
+        self.assertIn("30 November 2026", self.page("en/terms/index.html"))
+        self.assertIn("30 نوفمبر 2026", self.page("ar/privacy/index.html"))
 
     def test_privacy_policy_states_the_reviewed_facts(self):
         en = self.page("en/privacy/index.html")
@@ -125,20 +125,24 @@ class BuiltSite(unittest.TestCase):
                      "8 days", "top 50", "AdMob", "non-personalised ads", "User Messaging Platform",
                      "European Economic Area", "US states", "App Tracking Transparency", "App Check",
                      "Crashlytics", "off until you turn them on", "“male” or “female”", "never sent to us",
-                     "aged 13 and over", "not directed at children under 13", "Remote Config", "GitHub Pages"):
+                     "aged 13 and over", "not directed at children under 13", "Remote Config", "GitHub Pages",
+                     "Cloudflare", "Dammam, Saudi Arabia", "one-time notice", "can’t be recovered", "unique",
+                     "200 Coins", "Apple processes the payment", "payment details", "Google sign-in", "delete your account"):
             self.assertIn(fact, en, fact)
         ar = self.page("ar/privacy/index.html")
-        for fact in ("8 أيام", "أفضل 50", "Google AdMob", "إعلانات غير مخصّصة", "13 عاماً", "«ذكر» أو «أنثى»", "App Check", "Crashlytics"):
+        for fact in ("8 أيام", "أفضل 50", "Google AdMob", "إعلانات غير مخصّصة", "13 عاماً", "«ذكر» أو «أنثى»", "App Check", "Crashlytics",
+                     "Cloudflare", "الدمام", "حساب ضيف", "Apple تعالج الدفع", "فريدة"):
             self.assertIn(fact, ar, fact)
 
     def test_deletion_and_terms_facts(self):
         deletion = self.page("en/account-deletion/index.html")
-        for fact in ("Delete cloud account", "type DELETE", "Delete my bubbulies account", "within one month", "7 days"):
+        for fact in ("Delete account", "guest accounts", "type DELETE", "Delete my bubbulies account", "within one month", "7 days"):
             self.assertIn(fact, deletion)
         self.assertIn("<ol>", deletion)
         terms = self.page("en/terms/index.html")
-        self.assertIn("no real-money purchases", terms)
-        self.assertIn("no cash value", terms)
+        self.assertNotIn("no real-money purchases", terms)
+        for fact in ("no cash value", "In-app purchases", "Restore Purchases", "accept responsibility", "invite reward"):
+            self.assertIn(fact, terms)
 
     def test_credits_link_every_license(self):
         credits = self.page("en/credits/index.html")

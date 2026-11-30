@@ -5,7 +5,7 @@
   "appStoreSeller": "Rawan Alghamdi",
   "supportEmail": "bubbulies.app@gmail.com",
   "baseUrl": "https://bubbulies.github.io",
-  "effectiveDate": "2026-11-23",
+  "effectiveDate": "2026-11-30",
   "minimumAge": 13,
   "appStoreUrl": "",
   "testFlightUrl": "",
@@ -37,6 +37,14 @@
       "en": "Google privacy policy",
       "ar": "سياسة الخصوصية لدى Google",
       "url": "https://policies.google.com/privacy",
+      "pages": [
+        "privacy"
+      ]
+    },
+    {
+      "en": "Cloudflare privacy policy",
+      "ar": "سياسة الخصوصية لدى Cloudflare",
+      "url": "https://www.cloudflare.com/privacypolicy/",
       "pages": [
         "privacy"
       ]
