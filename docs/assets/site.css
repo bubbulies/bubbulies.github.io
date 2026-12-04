@@ -202,3 +202,10 @@ main { width: min(1140px, calc(100% - 48px)); margin-inline: auto; }
   .document { border: 0; box-shadow: none; padding: 0; }
   body { background: #fff; }
 }
+/* Apple's "Download on the App Store" badge: official artwork, unmodified, at least 40 px tall,
+   clear space of a quarter of its height on every side, no hover effects. */
+.store-badge { display: inline-flex; padding: 12px; border-radius: 12px; line-height: 0; }
+.store-badge img { display: block; width: auto; height: 48px; }
+.hero-actions:has(.store-badge) { align-items: center; }
+.store-box { margin-top: 28px; }
+.store-box .store-badge { margin-inline-start: -12px; }

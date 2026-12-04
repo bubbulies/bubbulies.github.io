@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "purpose": "Apple's official \"Download on the App Store\" badges, used unmodified to link to the bubbulies App Store listing",
+  "owner": "Apple Inc. The badge artwork is Apple's; it is used under Apple's App Store marketing guidelines, not under the site's artwork license",
+  "obtainedFrom": "Apple Marketing Tools (https://toolbox.marketingtools.apple.com/app-store/), linked from https://developer.apple.com/app-store/marketing/guidelines/",
+  "retrievedOn": "2026-12-05",
+  "guidelines": "https://developer.apple.com/app-store/marketing/guidelines/",
+  "usage": "Black badge (preferred), localized to the page language, byte-for-byte as downloaded; shown at 48 px tall (minimum 40 px) with clear space of at least one quarter of the badge height; never animated, recolored or used as a button style",
+  "images": [
+    {
+      "output": "app-store-badge-en.svg",
+      "source": "https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/en-us",
+      "svgTitle": "Download_on_the_App_Store_Badge_US-UK_RGB_blk_4SVG_092917",
+      "bytes": 10804,
+      "sha256": "a26fc5b38380272c92e9019a2eb8b45542a66814b3e2b203772db8904b9fb99f"
+    },
+    {
+      "output": "app-store-badge-ar.svg",
+      "source": "https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/ar-ar",
+      "svgTitle": "Download_on_the_App_Store_Badge_AR_RGB_blk_102417",
+      "bytes": 10218,
+      "sha256": "1824fcf05bd3d5a01d0992f6eae6f6d5b26e4a2db07a144d56fa0e12216c238d"
+    }
+  ]
+}

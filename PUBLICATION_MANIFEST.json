@@ -24,6 +24,21 @@
       "bytes": 3249
     },
     {
+      "path": "PublicSite/assets/badges/app-store-badge-ar.svg",
+      "sha256": "1824fcf05bd3d5a01d0992f6eae6f6d5b26e4a2db07a144d56fa0e12216c238d",
+      "bytes": 10218
+    },
+    {
+      "path": "PublicSite/assets/badges/app-store-badge-en.svg",
+      "sha256": "a26fc5b38380272c92e9019a2eb8b45542a66814b3e2b203772db8904b9fb99f",
+      "bytes": 10804
+    },
+    {
+      "path": "PublicSite/assets/badges/provenance.json",
+      "sha256": "7c59e232ec803247e67d54d407b41152af1382008b0236ab84568021a042891d",
+      "bytes": 1546
+    },
+    {
       "path": "PublicSite/assets/icon-180.webp",
       "sha256": "eee2d4e8327586b33b3810536a450c2006f17442dba24c8c5aef4b82e1e5bc5e",
       "bytes": 5366
@@ -130,28 +145,28 @@
     },
     {
       "path": "PublicSite/content/ar.json",
-      "sha256": "01fc6dbb1741ad650df8f62de160773cbece64ceb2ea017f3e1aa4e8d861a627",
-      "bytes": 62416
+      "sha256": "65805692d1f86880f92cf5487020fa4deaf18d505a4708defbf135ab17f01337",
+      "bytes": 62599
     },
     {
       "path": "PublicSite/content/en.json",
-      "sha256": "dfe3b77b8f6cf5602a2549c68db507e7286f0566e43242e62e6416515bf28a52",
-      "bytes": 44393
+      "sha256": "f6cfb56381d64b7c8151f01306cbb3be3ee378229b18e2093fa2a9be0c1b127d",
+      "bytes": 44528
     },
     {
       "path": "PublicSite/publisher.json",
-      "sha256": "5ae5437d6669dc4cdfd56bb0a738945b1019841642194aecd3abda5e28ac745b",
-      "bytes": 2528
+      "sha256": "569e4fed86adc9307c4b6b97f331e56755d341141b2e52d1e514d293b87b066a",
+      "bytes": 2567
     },
     {
       "path": "PublicSite/site.css",
-      "sha256": "0362206603465d260f47ba4b2b95665b83f54bf1284c61e477e9428dd3719c7e",
-      "bytes": 13943
+      "sha256": "05276d423c27c6cfe08fd8151d00bf776911ce28b9c983c0023771be6699ed32",
+      "bytes": 14419
     },
     {
       "path": "PublicSite/tests/test_site.py",
-      "sha256": "42d40215e397214f151010a73647cc61a509478c6402423d0d508c6c42a395c4",
-      "bytes": 13783
+      "sha256": "a8a3ae9f276e6736d7d3ea81ce6958ec616184acab580a59c2f30797a0730115",
+      "bytes": 16083
     },
     {
       "path": "README.md",
@@ -160,8 +175,8 @@
     },
     {
       "path": "Tools/build_public_site.py",
-      "sha256": "ce491fb9c506276e5fcdb6aaf5b63ca53dbbd92ae16f10fc7c00856e37f3f8a5",
-      "bytes": 33675
+      "sha256": "0b8095a39aa93f931c387982aa34b153cb71dd8da934dfc384b847a0d121d4a7",
+      "bytes": 34314
     },
     {
       "path": "Tools/prepare_assets.py",
@@ -190,8 +205,8 @@
     },
     {
       "path": "docs/404.html",
-      "sha256": "000301aff8ccb5a2c155c84132534f92605ec747efef152f8e6cd4e7f51b0480",
-      "bytes": 3092
+      "sha256": "2820f9ed109c9e6fa0f8d493ef02db46d14c092882a3fd0a5daf5ad48967676a",
+      "bytes": 3328
     },
     {
       "path": "docs/account-deletion/index.html",
@@ -210,13 +225,13 @@
     },
     {
       "path": "docs/ar/credits/index.html",
-      "sha256": "20452df4728209c0231d84164bab64db7d593277dc1daec55b6b86427cc7c4a7",
-      "bytes": 7908
+      "sha256": "961a7d0f774437e9552a0010ad56806938de21ae5d20e7c3cc6d6a96231599fe",
+      "bytes": 8050
     },
     {
       "path": "docs/ar/index.html",
-      "sha256": "b1522c153c44a9e75cd8ccd415c2ba29fd28e87ae04b39bf688a1dca93d69f52",
-      "bytes": 9943
+      "sha256": "16b8985b76739422cb673f7e5ff0efaa4f1bdd2d0dd90edfdc2a2f5306ff0391",
+      "bytes": 10058
     },
     {
       "path": "docs/ar/privacy/index.html",
@@ -225,13 +240,28 @@
     },
     {
       "path": "docs/ar/support/index.html",
-      "sha256": "62f12a709915b54dee6ff2c814374d348bc939b7afc526b0a3aa65fbaec28c63",
-      "bytes": 8527
+      "sha256": "e7e3b1410adc02e9375c0b724351e1b0d9b1282598a30dbffed82c64010104d4",
+      "bytes": 8814
     },
     {
       "path": "docs/ar/terms/index.html",
       "sha256": "3b8d09cf66efea105e0c0b46037410484b64e7db0d458fb0634d4cce48984869",
       "bytes": 16609
+    },
+    {
+      "path": "docs/assets/badges/app-store-badge-ar.svg",
+      "sha256": "1824fcf05bd3d5a01d0992f6eae6f6d5b26e4a2db07a144d56fa0e12216c238d",
+      "bytes": 10218
+    },
+    {
+      "path": "docs/assets/badges/app-store-badge-en.svg",
+      "sha256": "a26fc5b38380272c92e9019a2eb8b45542a66814b3e2b203772db8904b9fb99f",
+      "bytes": 10804
+    },
+    {
+      "path": "docs/assets/badges/provenance.json",
+      "sha256": "7c59e232ec803247e67d54d407b41152af1382008b0236ab84568021a042891d",
+      "bytes": 1546
     },
     {
       "path": "docs/assets/icon-180.webp",
@@ -315,8 +345,8 @@
     },
     {
       "path": "docs/assets/site.css",
-      "sha256": "0362206603465d260f47ba4b2b95665b83f54bf1284c61e477e9428dd3719c7e",
-      "bytes": 13943
+      "sha256": "05276d423c27c6cfe08fd8151d00bf776911ce28b9c983c0023771be6699ed32",
+      "bytes": 14419
     },
     {
       "path": "docs/assets/world-candy-skies.webp",
@@ -355,13 +385,13 @@
     },
     {
       "path": "docs/en/credits/index.html",
-      "sha256": "b80b819bae3e92a554305a43d7292b5c67157183184ea5ef321cf2faec9adb60",
-      "bytes": 6826
+      "sha256": "4b3750943f72664988869ba48bcf391cf05bcfde5c007cd4818a8de8a7ce4b57",
+      "bytes": 6930
     },
     {
       "path": "docs/en/index.html",
-      "sha256": "c22b8baa389e09869ea742cff62a3da646d352022a34d1e25dfc12e027098b6e",
-      "bytes": 7944
+      "sha256": "8b83e67895f2a4c4ac8f1743af41d847cf190faa873e8cc25ea8fcbc2ef8e2c5",
+      "bytes": 8069
     },
     {
       "path": "docs/en/privacy/index.html",
@@ -370,8 +400,8 @@
     },
     {
       "path": "docs/en/support/index.html",
-      "sha256": "820a4ec63c77896369729e1ae03ad0334f6b26526049471c507e265fcfb96f93",
-      "bytes": 6710
+      "sha256": "0062e33dae7602981d35b2d02da427e2bf9492ac910739ef361be732e056f916",
+      "bytes": 6985
     },
     {
       "path": "docs/en/terms/index.html",
@@ -380,8 +410,8 @@
     },
     {
       "path": "docs/i/index.html",
-      "sha256": "28beef7f56e4b872770ff5e7157061bc2b3814ae243ec6ed8bb0e0a08a934d27",
-      "bytes": 2376
+      "sha256": "7c8bc5f1897124f1f663fac8fbea0ace4aa2454a37e1b96447ad33dea2a6cea9",
+      "bytes": 2612
     },
     {
       "path": "docs/index.html",
@@ -390,8 +420,8 @@
     },
     {
       "path": "docs/legal-documents.json",
-      "sha256": "298534d8cb2429f35d4cb8db71b6432ef43df8dc26a24a454417ea8e793c9276",
-      "bytes": 104108
+      "sha256": "0c4e5118561b0adaa2d05969d13416f2897b5148eb068e7c2f2f149a9a3eda87",
+      "bytes": 104354
     },
     {
       "path": "docs/privacy/index.html",

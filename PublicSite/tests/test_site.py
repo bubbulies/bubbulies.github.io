@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import copy
+import hashlib
 import importlib.util
 import json
 from pathlib import Path
@@ -64,6 +65,37 @@ class BuiltSite(unittest.TestCase):
         self.assertIn('name="robots" content="noindex"', invite)
         # /i/<code> is served by 404.html when the app is missing: it explains the invitation too.
         self.assertIn("Opened an invitation link?", self.page("404.html"))
+
+    def test_app_store_badge_links_to_the_listing_in_each_language(self):
+        store = 'href="https://apps.apple.com/app/id6835146831"'
+        self.assertEqual(CONFIG["appStoreUrl"], "https://apps.apple.com/app/id6835146831")
+        for language in ("en", "ar"):
+            for page_id in ("home", "support"):
+                text = self.page(builder.route(language, page_id) + "index.html")
+                self.assertIn(store, text, (language, page_id))
+                self.assertIn(f'assets/badges/app-store-badge-{language}.svg', text, (language, page_id))
+                other = "ar" if language == "en" else "en"
+                self.assertNotIn(f'app-store-badge-{other}.svg', text, (language, page_id))
+        for name in ("i/index.html", "404.html"):
+            text = self.page(name)
+            self.assertIn(store, text, name)
+            self.assertIn("/assets/badges/app-store-badge-en.svg", text, name)
+            self.assertIn("/assets/badges/app-store-badge-ar.svg", text, name)
+        heights = [int(h) for text in self.all_html().values()
+                   for h in re.findall(r'<img src="[^"]*app-store-badge-[a-z]{2}\.svg" width="\d+" height="(\d+)"', text)]
+        self.assertTrue(heights)
+        self.assertGreaterEqual(min(heights), 40)  # Apple's minimum on-screen badge height
+
+    def test_app_store_badges_are_apples_unmodified_artwork(self):
+        provenance = json.loads((ROOT / "PublicSite/assets/badges/provenance.json").read_text(encoding="utf-8"))
+        self.assertTrue(provenance["obtainedFrom"].startswith("Apple Marketing Tools (https://toolbox.marketingtools.apple.com/"))
+        self.assertEqual({r["output"] for r in provenance["images"]}, {"app-store-badge-en.svg", "app-store-badge-ar.svg"})
+        for record in provenance["images"]:
+            self.assertTrue(record["source"].startswith("https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/"))
+            data = (self.out / "assets/badges" / record["output"]).read_bytes()
+            self.assertEqual(hashlib.sha256(data).hexdigest(), record["sha256"], record["output"])
+            self.assertIn(record["svgTitle"].encode(), data)
+            self.assertNotRegex(data.decode("utf-8").lower(), r"<script|\bon[a-z]+=|href=|url\(")
 
     def test_no_scripts_trackers_forms_or_remote_assets(self):
         for name, text in self.all_html().items():

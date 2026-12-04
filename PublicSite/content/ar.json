@@ -15,7 +15,8 @@
     "homeCta": "احصل على المساعدة",
     "privacyCta": "الخصوصية باختصار",
     "comingSoon": "قريباً على App Store لأجهزة iPhone.",
-    "appStore": "حمّلها من App Store",
+    "appStore": "تنزيل من App Store",
+    "getApp": "احصل على bubbulies",
     "factLevels": "50 مرحلة مغامرة",
     "factWorlds": "5 عوالم حالمة",
     "factFree": "مجانية وإعادة المحاولة مجانية",
@@ -651,7 +652,7 @@
           "id": "trademarks",
           "title": "العلامات التجارية",
           "paragraphs": [
-            "Apple وiPhone وApp Store و«تسجيل الدخول باستخدام Apple» علامات تجارية لشركة Apple Inc. وGoogle وFirebase وAdMob علامات تجارية لشركة Google LLC. ولا يعني استخدامها هنا أي تأييد."
+            "Apple وشعار Apple وiPhone و«تسجيل الدخول باستخدام Apple» علامات تجارية لشركة Apple Inc. مسجّلة في الولايات المتحدة ودول ومناطق أخرى، وApp Store علامة خدمة لشركة Apple Inc. وGoogle وFirebase وAdMob علامات تجارية لشركة Google LLC. ولا يعني استخدامها هنا أي تأييد."
           ],
           "items": []
         }

@@ -295,10 +295,18 @@ def footer_html(locale, language, config, pre):
             f'<nav aria-label="{esc(ui["allPages"])}">{links}</nav></footer>')
 
 
-def store_html(locale, config):
+def badge_html(locale, language, config, pre, lang_attrs=False):
+    """Apple's official "Download on the App Store" badge (assets/badges/, unmodified; see provenance.json there).
+    Shown in the page's language, 48 px tall (Apple's minimum is 40 px) with clear space from .store-badge padding."""
+    attrs = f' lang="{language}" dir="{"rtl" if language == "ar" else "ltr"}"' if lang_attrs else ""
+    return (f'<a class="store-badge" rel="noopener" href="{esc(config["appStoreUrl"])}"{attrs}>'
+            f'<img src="{pre}assets/badges/app-store-badge-{language}.svg" width="144" height="48" alt="{esc(locale["ui"]["appStore"])}"></a>')
+
+
+def store_html(locale, language, config, pre):
     ui = locale["ui"]
     if config.get("appStoreUrl"):
-        return f'<a class="button button-pink" rel="noopener" href="{esc(config["appStoreUrl"])}">{esc(ui["appStore"])}</a>'
+        return badge_html(locale, language, config, pre)
     return f'<span class="soon-pill">{esc(ui["comingSoon"])}</span>'
 
 
@@ -320,7 +328,7 @@ def render_home(locale, language, config, pre):
         f'<p class="eyebrow" lang="en" dir="ltr">bubbulies</p>'
         f'<h1>{esc(ui["tagline"])}</h1>'
         f'<p class="hero-summary">{esc(page["summary"])}</p>'
-        f'<div class="hero-actions">{store_html(locale, config)}'
+        f'<div class="hero-actions">{store_html(locale, language, config, pre)}'
         f'<a class="button button-light" href="#privacy-at-a-glance">{esc(ui["privacyCta"])}</a>'
         f'<a class="button button-light" href="{pre + route(language, "support")}">{esc(ui["homeCta"])}</a></div>'
         f'</div><div class="hero-art" aria-hidden="true">'
@@ -346,6 +354,8 @@ def render_document(locale, language, page_id, config, pre):
         f'<img class="contents-mascot" src="{pre}assets/mascot.webp" width="420" height="420" alt="" loading="lazy"></aside>'
         f'<article class="document">{render_sections(page, email)}'
     ]
+    if page_id == "support" and config.get("appStoreUrl"):
+        out.append(f'<section class="store-box" id="get-the-app"><h2>{esc(ui["getApp"])}</h2>{badge_html(locale, language, config, pre)}</section>')
     if page_id in ("privacy", "support", "account-deletion"):
         out.append(f'<div class="contact-box"><a class="button button-pink" href="mailto:{quote(email, safe="@.+")}">{esc(ui["contact"])}</a>'
                    f'<span dir="ltr">{esc(email)}</span></div>')
@@ -425,8 +435,7 @@ def install_links_html(content, config):
     """App Store when live, otherwise the public TestFlight link, otherwise "coming soon"."""
     en, ar = content["en"]["ui"], content["ar"]["ui"]
     if config.get("appStoreUrl"):
-        return (f'<a class="button button-pink" rel="noopener" href="{esc(config["appStoreUrl"])}" lang="en" dir="ltr">{esc(en["appStore"])}</a>'
-                f'<a class="button button-pink" rel="noopener" href="{esc(config["appStoreUrl"])}" lang="ar" dir="rtl">{esc(ar["appStore"])}</a>')
+        return badge_html(content["en"], "en", config, "/", True) + badge_html(content["ar"], "ar", config, "/", True)
     if config.get("testFlightUrl"):
         return (f'<a class="button button-pink" rel="noopener" href="{esc(config["testFlightUrl"])}" lang="en" dir="ltr">{esc(en["inviteTestFlight"])}</a>'
                 f'<a class="button button-pink" rel="noopener" href="{esc(config["testFlightUrl"])}" lang="ar" dir="rtl">{esc(ar["inviteTestFlight"])}</a>')

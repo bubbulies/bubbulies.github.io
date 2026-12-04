@@ -16,6 +16,7 @@
     "privacyCta": "Privacy at a glance",
     "comingSoon": "Coming soon to the App Store for iPhone.",
     "appStore": "Download on the App Store",
+    "getApp": "Get bubbulies",
     "factLevels": "50 Adventure levels",
     "factWorlds": "5 dreamy worlds",
     "factFree": "Free to play, free retries",
@@ -651,7 +652,7 @@
           "id": "trademarks",
           "title": "Trademarks",
           "paragraphs": [
-            "Apple, iPhone, App Store and Sign in with Apple are trademarks of Apple Inc. Google, Firebase and AdMob are trademarks of Google LLC. Their use here does not imply endorsement."
+            "Apple, the Apple logo, iPhone and Sign in with Apple are trademarks of Apple Inc., registered in the U.S. and other countries and regions. App Store is a service mark of Apple Inc. Google, Firebase and AdMob are trademarks of Google LLC. Their use here does not imply endorsement."
           ],
           "items": []
         }
